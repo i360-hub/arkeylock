@@ -465,7 +465,7 @@ def footer_html():
 <div><h3>Also Serving</h3><p style="color:#cbd5e1">{esc(also)} — and the greater Hot Springs area, 24/7.</p>
 <p><img src="/assets/img/bbb-rating-locksmith.webp" alt="A+ BBB rated locksmith" width="170" height="77" loading="lazy" style="margin-top:.4rem;border-radius:6px"></p></div>
 </div>
-<div class="fbtm"><span>&copy; 2026 {esc(SITE['legalName'])}. All rights reserved.</span><span>Hot Springs, Arkansas locksmith</span><span>Smart Site by <a href="https://impact360media.com" target="_blank" rel="noopener">Impact 360</a></span></div>
+<div class="fbtm"><span>&copy; 2026 {esc(SITE['legalName'])}. All rights reserved.</span><span>Hot Springs, Arkansas locksmith</span><span>Website by <a href="https://www.impact360media.com" target="_blank" rel="nofollow noopener">Impact 360 Media</a></span></div>
 </div></footer></body></html>"""
 
 def org_node():
